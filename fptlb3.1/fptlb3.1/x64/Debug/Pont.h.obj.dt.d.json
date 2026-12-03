@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\denes\\source\\repos\\fptlb3.1\\fptlb3.1\\pont.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\denes\\source\\repos\\fptlb3.1\\fptlb3.1\\egyenes.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

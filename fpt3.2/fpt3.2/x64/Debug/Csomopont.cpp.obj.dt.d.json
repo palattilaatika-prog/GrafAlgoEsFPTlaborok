@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\denes\\source\\repos\\fpt3.2\\fpt3.2\\csomopont.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\denes\\source\\repos\\fpt3.2\\fpt3.2\\csomopont.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
