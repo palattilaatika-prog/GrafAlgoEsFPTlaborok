@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="grafalgolaborWeek2/grafalgolaborWeek2.vcxproj" />
+</Solution>
