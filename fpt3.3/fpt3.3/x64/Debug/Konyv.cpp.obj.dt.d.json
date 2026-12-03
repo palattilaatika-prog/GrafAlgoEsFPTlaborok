@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\denes\\source\\repos\\fpt3.3\\fpt3.3\\konyv.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\denes\\source\\repos\\fpt3.3\\fpt3.3\\konyv.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

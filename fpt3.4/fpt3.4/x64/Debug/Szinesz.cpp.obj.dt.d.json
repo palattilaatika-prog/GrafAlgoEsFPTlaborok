@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\denes\\source\\repos\\fpt3.4\\fpt3.4\\szinesz.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\denes\\source\\repos\\fpt3.4\\fpt3.4\\szinesz.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
